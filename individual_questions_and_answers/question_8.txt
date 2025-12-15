@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How do I get answers to what seems to be a legal question?",
+    "Broker Answer": "Talk to one of our brokers first. They may have a simple answer. If not,  refer your client to a local real estate attorney.",
+    "Question Type": "Law"
+}

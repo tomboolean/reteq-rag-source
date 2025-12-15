@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if the buyer wants to swich lenders",
+    "Broker Answer": "Buyer may do so within written approval from the Seller and usually completed within the inspection period.",
+    "Question Type": "Negotiations"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What do I do if my Buyer wants to see a FSBO?",
+    "Broker Answer": "Contact the owner first to see if they are willing to cooperate with you, the Buyer's Agent.. If so, negotiate your Buyer's agent commission with the Seller. Get it in writing, then show the property.. If not, inform your Buyer they may have to pay your commission (if you have a Buyer Broker agreement).. Once you come to terms on the commission, then go show the property.",
+    "Question Type": "Negotiations"
+}

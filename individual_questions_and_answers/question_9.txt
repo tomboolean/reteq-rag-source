@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "I practice in a state that allows Realtors to write real estate contracts.",
+    "Broker Answer": "This is called an attorney in fact state where you as the agent can write a contract on behalf of a client without an attorney reviewing or drafting for you.",
+    "Question Type": "Law"
+}

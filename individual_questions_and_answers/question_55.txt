@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "We inspected the home and found mold,  what do we do?",
+    "Broker Answer": "Mold is tricky and can be dangerous,  once it comes up on the inspection period the Buyer must do futher investigation with a mold or remediation specialist to explore how to fix it.  The Buyer can request the Seller to remediate the mold before close of escrow.  ",
+    "Question Type": "Contracts"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The Seller had the water/gas or electric utility turned off before the close of escrow.",
+    "Broker Answer": "The Seller should keep the utlities on until final walkthrough is completed.  Ask the Sellers to turn them back on until that is finsihed.; final walkthrough is completed about 24-48 hours before close of escrow.",
+    "Question Type": "Negotiations"
+}

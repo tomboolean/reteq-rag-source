@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I provide financial and/or tax advice to my clients?",
+    "Broker Answer": "No. Advise them to contact a financial and/or tax professional.",
+    "Question Type": "Law"
+}

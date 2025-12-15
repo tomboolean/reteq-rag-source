@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What should we look at on the title report",
+    "Broker Answer": "Read the entire report,  look for liens, jugements, and review with your clients.  Many things can pop up on this document and its critical to know all pertinent information.  In some cases you may hear from the title company on this as well.",
+    "Question Type": "Escrow.Title"
+}

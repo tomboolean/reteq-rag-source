@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do you recommend the technologies provided by the MLS",
+    "Broker Answer": "Yes,  once you start to scale your business you will find many of the MLS supported technologies are benefical and help your productivity.",
+    "Question Type": "MLS"
+}

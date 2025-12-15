@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Does the seller have to comply with the buyers request?",
+    "Broker Answer": "No, the seller may approve, partially approve, or deny the request.  The responses are drafted on the BINSR form itsself.",
+    "Question Type": "BINSR"
+}

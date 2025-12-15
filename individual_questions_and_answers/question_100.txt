@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Should I indicate a credit amount on a Seller Response?",
+    "Broker Answer": "No, a BINSR is not fpr changing terms or asking for a credit.  Its strictly for asking for repairs to be completed.  If you want a credit please draft an addendum along with the BINSR.  Also note,  the BINSR is never sent to the lender it can effect underwriting on a mortgage.",
+    "Question Type": "BINSR"
+}

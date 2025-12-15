@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My seller is a Trust.  What documents will the brokerage and title need to verify who signs",
+    "Broker Answer": "Your file, broker and title will need the trust agreements in order to close escrow.  Whom ever signs on behalf of the trust will need to sign the contract and the deed at close of escrow.",
+    "Question Type": "Law"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "A listing Agent seems to be  'poaching' my Buyers....what can I do?",
+    "Broker Answer": "Talk to your Broker.",
+    "Question Type": "Ethics"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How much does joing the association cost",
+    "Broker Answer": "Every MLS has different fees and offers different tools and programs.  All, however will provide you access to local inventory to list property and represent Buyers.",
+    "Question Type": "MLS"
+}

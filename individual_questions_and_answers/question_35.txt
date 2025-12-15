@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do we have to have wet signatures on the contract",
+    "Broker Answer": "No you can use a digital signature thats approved by the department of real estate and your broker.",
+    "Question Type": "Contracts"
+}

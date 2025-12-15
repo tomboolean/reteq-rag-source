@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Sellers think disclosure shows weakness and it's better to sell 'as is' ..letting the Buyer beware.",
+    "Broker Answer": "You must explain how discloure is not a bad thing,  how it protects Sellers, and gives Buyers confidence. ",
+    "Question Type": "Disclosures"
+}

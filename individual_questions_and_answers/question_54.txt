@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "There is no HOA do I still need the form to sign?",
+    "Broker Answer": "If there are no HOA docs then ask your broker if you need an exemption for your file.  Also remember the property could have CCR's and those need to be reviewed with our client when delievered from the title company.",
+    "Question Type": "Contracts"
+}

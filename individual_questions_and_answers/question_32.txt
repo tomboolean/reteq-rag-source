@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can my Buyer assign an approved valid contract?",
+    "Broker Answer": "Yes, as long as both original parties agree and the new assignee accepts the terms of the original contract.",
+    "Question Type": "Contracts"
+}

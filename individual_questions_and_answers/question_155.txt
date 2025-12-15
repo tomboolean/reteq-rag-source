@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "If a preliminary title report has been ordered with the listing agent's title company, we went with another title company, who pays for the preliminary title report?",
+    "Broker Answer": "Usually the title company who ordred the preliminary title report will pay, but check first. ",
+    "Question Type": "Escrow.Title"
+}

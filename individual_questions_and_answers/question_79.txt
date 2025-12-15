@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What does \"Clear Cooperation\"  mean",
+    "Broker Answer": "All listings must be entered into MLS as live or coming soon within one business day of public marketing",
+    "Question Type": "MLS"
+}

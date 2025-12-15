@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Who has the most leverage during an escrow?",
+    "Broker Answer": "Before a offer is accepted, the Seller...they own the property and can say yes or no.. Once Buyer and Seller come to terms escrow is opened, the Buyer has leverage as long as they are within their inspection period... Once all Buyer contingencies are removed, both parties are equally committed.. A Seller can obtain a backup offer. This can provide additional assurance and leverage against the Buyer during their contingency periods.",
+    "Question Type": "Negotiations"
+}

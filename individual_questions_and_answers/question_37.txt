@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How do I extend my inspection period?",
+    "Broker Answer": "Draft an extension addendum and present it to the Seller before the end of the inspection period.  If they accept you have more time.  If they deny, you need to submit the BINSR before the inspection period concludes.",
+    "Question Type": "Contracts"
+}

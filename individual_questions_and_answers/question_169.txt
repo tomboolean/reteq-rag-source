@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "State specifics",
+    "Broker Answer": "No sooner than 90 days prior to expiration.",
+    "Question Type": "Licensing"
+}

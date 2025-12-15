@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Buyers got an accepted offer from Sellers going through a divorce. How do I best manage this?",
+    "Broker Answer": "The Seller relationship issues are the responsibility of the listing Agent, not the selling agent.. Be aware and ready for potential timing/signature issues. Their attorney may get involved.. Develop an excellent and open communication relationship with the Listing Agent.. Keep yourself and your Buyer flexible and hold to the contract timing and agreements as your fiduciary responsibilty is to the Buyer.",
+    "Question Type": "Law"
+}

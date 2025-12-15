@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do I need to join more than one MLS?",
+    "Broker Answer": "Not generally. the MLS that serves the area in which you do business should suffice.",
+    "Question Type": "MLS"
+}

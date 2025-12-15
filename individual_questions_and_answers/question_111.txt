@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can the agent help the seller fill out the SPDS",
+    "Broker Answer": "No,  this is for the Seller only.  Do not fill this out on their behalf.",
+    "Question Type": "Disclosures"
+}

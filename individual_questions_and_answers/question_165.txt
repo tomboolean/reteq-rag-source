@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Who should I alert if the client is threatening litigation",
+    "Broker Answer": "Contact your broker ASAP!",
+    "Question Type": "Resources"
+}

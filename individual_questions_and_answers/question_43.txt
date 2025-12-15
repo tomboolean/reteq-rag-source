@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How often are contract docs updated by the AZ Association of Realtors?",
+    "Broker Answer": "Contracts,  Addenda are updated randomly by the State.  It is best to stay updated with you State, Local and National associations.  They will send out emails and notifications of these changes.  Your broker is also a great place to start.  The software companies will also provide you the most updated addendums and its good to know if changes were made so you can properly advise your clients during negotiations.",
+    "Question Type": "Contracts"
+}

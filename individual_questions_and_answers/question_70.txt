@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do i have to join an association",
+    "Broker Answer": "Yes, if your broker is a member of the local, state and National association. You must join  as well",
+    "Question Type": "MLS"
+}

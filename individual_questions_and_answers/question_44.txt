@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How to best write a Buyer Contingency to protect my Buyer.",
+    "Broker Answer": "First review the Buyer Contingency Addendum,  there are two situations you can find yourself in.  First,  is the property your Seller is Selling comes into question.  Is the property already under contract and pending or is the property not pending yet.  That will help you decide which situation your client is in and which part of the Buyer Contingency Addendum you should elect to use.",
+    "Question Type": "Contracts"
+}

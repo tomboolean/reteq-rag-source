@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can Buyer and Seller sign different copies of the same document?",
+    "Broker Answer": "Yes, the is called 'counterpart signatures'. It's not preferred but it is legal and valid.",
+    "Question Type": "Contracts"
+}

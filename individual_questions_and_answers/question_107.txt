@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do addendums only relate to one side of the transaction?",
+    "Broker Answer": "No,  all Addendums need to be mutal and executed by both Buyer and Seller.",
+    "Question Type": "Addenda"
+}

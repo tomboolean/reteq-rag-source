@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Buyers are writing an offer and they want the furniture and the sports car in the garage. Help.",
+    "Broker Answer": "It is preferable to keep your client focused on real estate. Furniture etc. are not real estate these items, they are personal property or 'chattel'.. If your client insists, use our Bill of Sale document for all non-real estate items.. Detail very carefully and accurately. ",
+    "Question Type": "Negotiations"
+}

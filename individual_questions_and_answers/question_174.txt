@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "I just saw the closing statement and noticed the Listing Agent is",
+    "Broker Answer": "When you showed the property, you accepted the commission as offered in MLS.",
+    "Question Type": "Ethics"
+}

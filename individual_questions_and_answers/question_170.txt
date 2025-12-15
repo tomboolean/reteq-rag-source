@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I create my own ads?  ",
+    "Broker Answer": "Yes, many agents do but its important to stay within the guidelines of your brokerage, NAR and the department of real estate.  This is where many agents  get in trouble and its best to understand completely.",
+    "Question Type": "AdvertisingMarketing"
+}

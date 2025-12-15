@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What is the timeline for getting a loan approved?",
+    "Broker Answer": "It can take several days for  buyer to get all the documents requested by the lender for preapproval.  The lender will tell you and your client what they can afford and what down payment they need.  Now its time to go house shopping.",
+    "Question Type": "Contracts"
+}

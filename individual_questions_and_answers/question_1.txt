@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Are the AAR documents legally binding",
+    "Broker Answer": "Yes,  once Buyer and Seller come to terms of a sale agreement the contract is binding.",
+    "Question Type": "Law"
+}

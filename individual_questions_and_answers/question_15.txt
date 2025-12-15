@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My listing is in a development that is governed by CC&Rs but the HOA is not solvent.",
+    "Broker Answer": "Best to hire an attorney to see if it makes sense to purchase the property.",
+    "Question Type": "Law"
+}

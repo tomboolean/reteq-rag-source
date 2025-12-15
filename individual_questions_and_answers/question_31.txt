@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can an Agent give a credit to the Seller or Buyer?",
+    "Broker Answer": "Yes,  please check your indepdedant contract agreement or ask your brokerwhat the company policy is around this.",
+    "Question Type": "Contracts"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "When should title be notifed on the transaction?",
+    "Broker Answer": "Upon contract execution make sure that the title company gets the purchase contract, counters and addendums.  They will start their title work.  The escrow officer which is sometimes a different person thant he title company will ask for the earnest money to be sent in from the Buyer.",
+    "Question Type": "Escrow.Title"
+}

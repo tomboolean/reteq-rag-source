@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The property was built before 1978 how do we handle the lead based paint inspection?",
+    "Broker Answer": "The buyer can elect to have the property tested for lead based paint during the inspection period.  If lead based paint is found in the proeprty the Buyer can request the seller to fix it by writing it into the BINSR.  The Lead Based Paint addendum is also needed in the State of Arizona as well for your file and all parties need to sign off on it.",
+    "Question Type": "Contracts"
+}

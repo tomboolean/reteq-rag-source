@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Sellers are very proud of their home and its condition and feel disclosing items devalues their property's position as a listing",
+    "Broker Answer": "You must explain how discloure is not a bad thing,  how it protects Sellers, and gives Buyers confidence. ",
+    "Question Type": "Disclosures"
+}

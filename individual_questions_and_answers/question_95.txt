@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can the buyer ask the seller for repairs to the property",
+    "Broker Answer": "Yes, this request should be detailed in section 1",
+    "Question Type": "BINSR"
+}

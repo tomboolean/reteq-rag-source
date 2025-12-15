@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How hard should I negotiate on behalf of my client?",
+    "Broker Answer": "Your fiduciary duty to your client is to do what you can in their best interest as long as that is legal and ethical.. A 'tough but fair' approach can be very effective.   Too 'hard' and the other side may shut down. Too 'soft' and you may get walked on.. You will need to develop your own personal style. Do what works best for you and your clients.",
+    "Question Type": "Negotiations"
+}

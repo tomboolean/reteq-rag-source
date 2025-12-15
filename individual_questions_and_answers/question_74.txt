@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "I noticed there are fines that can be given in the MLS,  how do I avoid this?",
+    "Broker Answer": "Please make sure you understand the rules set by each MLS.  It is important to list properties with accurate information and provide ample photos to market a listing.  Those are the two main reasons and agent can get fined.",
+    "Question Type": "MLS"
+}

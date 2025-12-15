@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Procuring cause situations.....",
+    "Broker Answer": "Talk to your Broker.",
+    "Question Type": "Ethics"
+}

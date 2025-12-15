@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The CC&Rs say some undesirable things about certain people and my client is concerned. ",
+    "Broker Answer": "Many CC&R docs can be quite old and run with the land.  Its best to advise your client to review them, they are typical delievered from the title company when you open escrow.  You can ask your title company to get them for you if you are doing your due diligence on the proeprty before you open escrow.. If unclear, check with escrow and if desired an attorney.",
+    "Question Type": "Law"
+}

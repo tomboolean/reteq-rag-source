@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Must the buyer make an election and  sign the third section of the BINSR?",
+    "Broker Answer": "Only if the seller responded in section two or did not respond at all.",
+    "Question Type": "BINSR"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Should I send the BINSR to the lender?",
+    "Broker Answer": "No. It's an agreement related to inspections and repairs.  This could effect underwriting and get a rejection from the lender.",
+    "Question Type": "BINSR"
+}

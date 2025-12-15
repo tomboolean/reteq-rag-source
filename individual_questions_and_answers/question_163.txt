@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What is a reliable source of Buyer information?",
+    "Broker Answer": "The Buyer Advisory is an excellent resource for Buyers in Arizona.",
+    "Question Type": "Resources"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The Buyers want to talk directly to my Sellers. Is this ok?",
+    "Broker Answer": "You cannot prevent it and you'll need the permission of both parties, but it is generally not a good idea. Avoid if at all possible.. Your Seller may make an error in disclosure that is innocent,unintended., but not in their best interest. . You as the Listing Agent must manage this.",
+    "Question Type": "Negotiations"
+}

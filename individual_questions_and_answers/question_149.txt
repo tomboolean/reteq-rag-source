@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can seller dictate the title company",
+    "Broker Answer": "No,  they will try especially if they have started title work and have a hold open policty.  The title company is negotiable between Buyer and Seller",
+    "Question Type": "Escrow.Title"
+}

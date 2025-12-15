@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The MLS listing states certian items to convey at closing.  Should I write these in the purchase agreement?",
+    "Broker Answer": "Yes, the purchase agreement will override what is stated in MLS.  All items to convey must be written in the purchase agreement. ",
+    "Question Type": "Negotiations"
+}

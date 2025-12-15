@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What do we do if a party to the contract is in potential breach",
+    "Broker Answer": "Once the breach has occured,  send a cure notice to remedy the sitation.. If not cured, the contract is in breach",
+    "Question Type": "Law"
+}

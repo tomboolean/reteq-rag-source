@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Buyer has not spoken to a Lender, how do I advise them?",
+    "Broker Answer": "Provide them several lender recommendations, a minimum of three is best.",
+    "Question Type": "Financing"
+}

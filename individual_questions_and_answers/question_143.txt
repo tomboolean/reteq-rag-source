@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if the air conditioner is no longer working at time of pre closing walkthrough",
+    "Broker Answer": "The property must be in like condition at closing as it was at time of contract, the Seller is required to fix it.",
+    "Question Type": "Negotiations"
+}

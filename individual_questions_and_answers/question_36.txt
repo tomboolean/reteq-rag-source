@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Does the Buyer Broker protect me if my Buyer views a property without me?",
+    "Broker Answer": "Yes,  the Buyer Broker protects your commission if your client views properties without you.  There is a beginning and ending date with this agreement and make sure to manage those timelines if the agreement is coming to an end you can extend.. Remember your fiduciary responsibities to the client, Obedience, Loyalty, Discipline, Care, Accountability and Responsibility.  Just because you have this agreement in place should not proclude you from giving the best client experience possible.. Tell them to tell other real estate agents they are working with you and your brokerage.. Call the Listing agent or Open house agent ahead of time to let them know your client is arriving with out your presence.",
+    "Question Type": "Contracts"
+}

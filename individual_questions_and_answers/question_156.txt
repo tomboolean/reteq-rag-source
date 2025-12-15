@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "May I call escrow directly?",
+    "Broker Answer": "Yes, it's often encouraged and helpful, working closely with your escrow officer will make the transaction go smooth.",
+    "Question Type": "Escrow.Title"
+}

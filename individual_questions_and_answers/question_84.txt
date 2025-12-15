@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How many lenders can my Buyer talk to?",
+    "Broker Answer": "As many as they like. There may be very different programs across various lenders. ",
+    "Question Type": "Financing"
+}

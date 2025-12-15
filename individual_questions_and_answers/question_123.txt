@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Should the Buyer sign a Pool Disclosure if the pool is part of a condo association?",
+    "Broker Answer": "Yes, your Buyer should know all the laws around having a pool whether is a community pool or a private pool.",
+    "Question Type": "Disclosures"
+}

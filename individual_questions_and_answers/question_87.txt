@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "May I call my Buyer's Lender?",
+    "Broker Answer": "Yes, if you have an Agency (fiduciary) relationship set up with your Buyer.",
+    "Question Type": "Financing"
+}

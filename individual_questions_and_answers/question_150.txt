@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can seller open title early?",
+    "Broker Answer": "Yes, upon listing of property the Seller can start something called a hold open policy for the Buyer.",
+    "Question Type": "Escrow.Title"
+}

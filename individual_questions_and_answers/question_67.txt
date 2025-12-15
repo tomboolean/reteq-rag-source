@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I give MLS access to my client?",
+    "Broker Answer": "Yes, limited access can be provided via a 'portal' that you send email notifications to your client based on their search criteria.",
+    "Question Type": "MLS"
+}

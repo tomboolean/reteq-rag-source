@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if my Seller's have never had homeowner's insurance?",
+    "Broker Answer": "Disclose this in place of the CLUE report and have the Buyer acknowledge acceptance.",
+    "Question Type": "Disclosures"
+}

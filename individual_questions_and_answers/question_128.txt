@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Both Buyer and Seller are arguing and causing issues in the transaction",
+    "Broker Answer": "It is up to you and the other Agent to manage this. Focus your clients on the end game...the most important goal of. successfully closing a mutually beneficial deal. It's not about winning and making the other party a loser.",
+    "Question Type": "Negotiations"
+}

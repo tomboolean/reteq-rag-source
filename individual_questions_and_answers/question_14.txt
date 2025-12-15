@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My client has to sign for her parents. How do I manage this?",
+    "Broker Answer": "You need a document called \"Power of Attorney\" which grants the daughter's right to sign. If you do not have this advise your clients to get it.. Store this document for your file, escrow will need it as well.",
+    "Question Type": "Law"
+}

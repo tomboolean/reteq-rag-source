@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "how should we best evaluate non-cash Buyer offers?",
+    "Broker Answer": "Buyer must weigh how long their 'loan lock' may be sustained with their lender as escrow may not be opened right away.",
+    "Question Type": "Financing"
+}

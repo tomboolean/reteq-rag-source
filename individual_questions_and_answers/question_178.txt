@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What do I do if I believe an Agent is committing an ethics viloation?",
+    "Broker Answer": "Talk to your Broker first. Then if agreed, contact your local Association of Realtors.",
+    "Question Type": "Ethics"
+}

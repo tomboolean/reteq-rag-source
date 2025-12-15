@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Are the CC&Rs enforcable?",
+    "Broker Answer": "Yes. CC&R's run with the land.",
+    "Question Type": "Law"
+}

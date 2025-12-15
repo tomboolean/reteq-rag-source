@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I change price with an addendum?",
+    "Broker Answer": "Yes, an addendum may be used to adjust the purchase price.  Both Buyer and Seller need to execute this.",
+    "Question Type": "Addenda"
+}

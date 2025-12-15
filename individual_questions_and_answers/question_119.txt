@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Seller's have done many repairs themselves versus a using contractor. Is this an issue?",
+    "Broker Answer": "The Seller must disclose that the repair was done. It's ok for owners to do their own repairs on the property in the state of Arizona.. Buyers should make sure they inspect the quality of these repairs during their inspection period.",
+    "Question Type": "Disclosures"
+}

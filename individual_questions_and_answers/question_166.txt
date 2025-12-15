@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How often must I renew my Arizona Real Estate Salesperson's license?",
+    "Broker Answer": "Every two years. 30 hours of education each time if you are licensed as a broker. Every two years. 24 hours of education each time if you are licensed as a sales person",
+    "Question Type": "Licensing"
+}

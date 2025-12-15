@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Are there any limitations to what the addenda can change?",
+    "Broker Answer": "Not really, any and all contract items may be changed by and Addendum, as long as both Buyer and Seller sign off on it.",
+    "Question Type": "Addenda"
+}

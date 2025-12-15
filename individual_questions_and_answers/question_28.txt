@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Are the most recent Arizona Association docu,ments in our system?",
+    "Broker Answer": "Yes they are automatically updated and availabe via our transaction management software.",
+    "Question Type": "Contracts"
+}

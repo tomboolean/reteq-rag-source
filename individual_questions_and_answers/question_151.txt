@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Does it make sense to run more than one preliminary title report",
+    "Broker Answer": "Not essential, hopefully the findings will be the same but if you have a feeling something has come up during escrow be prudent and ask the title company to run another report.",
+    "Question Type": "Escrow.Title"
+}

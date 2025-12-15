@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if the property appraises for less than the sales price",
+    "Broker Answer": "The Buyer should notify the Seller immeditately that the property did not appraise.  Now its time to go back to the drawing board and renegotiate the terms of the deal through an addendum.  You only have up to 5 days to do this and it should be done in a timely manner so you don't lose your buyers earnest money.",
+    "Question Type": "Negotiations"
+}

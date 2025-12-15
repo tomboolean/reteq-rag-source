@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I customize the tabs and the look of my MLS home page?",
+    "Broker Answer": "It depends on the MLS you join,  some will allow you to cater your experience yes.",
+    "Question Type": "MLS"
+}

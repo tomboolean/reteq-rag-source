@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "AZ is a community property state. What signatures are required?",
+    "Broker Answer": "Both spouses are required to sign all docuemnts, and each spouse should have a dedicated email address for signing if you are signging documents electronically.",
+    "Question Type": "Contracts"
+}

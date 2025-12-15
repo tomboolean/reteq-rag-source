@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Buyers are from a state where only attorneys write contracts. How do I manage this?",
+    "Broker Answer": "Explain to your client the state statute that allows you to write and explain the 'culture' of . this being common real estate business practice. Remind them they have the right and can always. bring in their attorney if they desire. If so, allow for extra document approval time.",
+    "Question Type": "Law"
+}

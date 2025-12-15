@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Who chooses title on the purhcase contract?",
+    "Broker Answer": "The Title company is negotiable between Buyer and Seller.",
+    "Question Type": "Escrow.Title"
+}

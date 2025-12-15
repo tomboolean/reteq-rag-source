@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I be fined for violaing MLS rules",
+    "Broker Answer": "Yes,  it deoends on the violation but understand the MLS rules is critcal for success.  Many agents can and will report you if you are giving out incorrect information or misleading in any way.",
+    "Question Type": "MLS"
+}

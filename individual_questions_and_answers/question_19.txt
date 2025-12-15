@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My seller is in default of their current mortgage",
+    "Broker Answer": "Ask you Seller permission to contact the mortage company on their behalf,  find out if the Seller is able to catch up on payments,  apply for a forbearance or could short sale.  Ask your broker for advice on foreclosure laws in your state.",
+    "Question Type": "Law"
+}

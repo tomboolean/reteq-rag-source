@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How should my Buyers take title on their property purchase?",
+    "Broker Answer": "Varies state by state. Best to have your Buyers discuss with Title and Escrow company or get advise from an estate attorney. Its not your responsibility to recommend how a Buyer should take title.. You may however, provide vesting definitions to your Buyers and give them options and what to discuss.",
+    "Question Type": "Escrow.Title"
+}

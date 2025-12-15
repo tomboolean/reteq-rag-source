@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The property was damaged during escrow, can the Buyer cancel?",
+    "Broker Answer": "The Seller must deliver the property to the Buyer in the same condition it was in at Contract acceptance. If the damage is bad the partines must negotiate on what and how to handle it.  . The Buyer may cancel if the repair or negitations is not agreeable.",
+    "Question Type": "Contracts"
+}

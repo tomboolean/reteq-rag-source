@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The property is listed in an area I am not familiar with on the MLS.",
+    "Broker Answer": "Please make sure you are educated on Selling in areas,  if you are not familiar or do not feel comfortable find an agent who is experienced in that area and maybe take a referral fee for sending the client over.  The client experience is paramount in situations like this,  its your fiduciary repsonsibility to have the best interest of the consumer.",
+    "Question Type": "MLS"
+}

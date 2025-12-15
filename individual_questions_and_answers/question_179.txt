@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "getting a higher commission percentage than I. I did more work. Is this ethical?",
+    "Broker Answer": "Not fun, but not an ethics violation. The listing side sets the cooperating commission. and it does not have to be the same as the Listing side commission. ",
+    "Question Type": "Ethics"
+}

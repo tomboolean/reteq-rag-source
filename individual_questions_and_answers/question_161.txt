@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How do I determine flood zones?",
+    "Broker Answer": "The MLS should have FEMA information in the tax records section,  if you need guidance call the MLS for instructions.. County website records. ",
+    "Question Type": "Resources"
+}

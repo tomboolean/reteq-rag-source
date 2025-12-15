@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "The AC is not working is this a requirement for the contract?",
+    "Broker Answer": "No a faulty AC must be inspected during the inspection period.  The buyer may ask the Seller to fix or replace the AC before close of escrow by using the BINSR at the end of the inspection period.",
+    "Question Type": "Contracts"
+}

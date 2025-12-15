@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can we send a cure notice regarding buyers financing",
+    "Broker Answer": "yes, anytime the Buyer doesn't meet one of the financing contingencies you can send a cure notice per the contract.",
+    "Question Type": "Law"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do I need to disclose if I am president of on the board of my HOA and have a property listed in the HOA",
+    "Broker Answer": "Yes,  this is pertinent to the transaction.  ",
+    "Question Type": "Disclosures"
+}

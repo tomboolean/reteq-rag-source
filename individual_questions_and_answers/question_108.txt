@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do we ever Letter an addendum?",
+    "Broker Answer": "No,  all Addendums are numbered never lettered on the contract.",
+    "Question Type": "Addenda"
+}

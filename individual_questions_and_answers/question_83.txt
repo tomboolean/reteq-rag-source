@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can a buyer change lenders once in escrow?",
+    "Broker Answer": "Yes, but check the contract as it will stipulate how long the buyer had to do that.. Yes but within contracted timing, and usually it has to have no financial effect on the Seller...expenses etc.",
+    "Question Type": "Financing"
+}

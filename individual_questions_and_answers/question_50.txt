@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Question",
+    "Broker Answer": "Answer",
+    "Question Type": "Contracts"
+}

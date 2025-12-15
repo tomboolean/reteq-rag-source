@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What happens if we have a dispute over the release of earnest money",
+    "Broker Answer": "The Title and Escrow Company's Legal department will make the decision",
+    "Question Type": "Law"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do I have to join the MLS",
+    "Broker Answer": "Yes, if you want access to the local inventory and if your broker is a member you are required to be a member as well.",
+    "Question Type": "MLS"
+}

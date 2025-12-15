@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "When should I Open Escrow?",
+    "Broker Answer": "Its usually the first business day after contract acceptance, unless agreed to otherwise in the purchase contract. As you learned in school time is of the essence.",
+    "Question Type": "Contracts"
+}

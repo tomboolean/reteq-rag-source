@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can a Buyer add cash to their side of the transaction?",
+    "Broker Answer": "Yes, but it has to have no financial effect on the Seller...expenses etc.",
+    "Question Type": "Financing"
+}

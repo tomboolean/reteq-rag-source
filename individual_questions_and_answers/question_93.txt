@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I submit a BINSR before the end of the contingency period.",
+    "Broker Answer": "The BINSR must be delievered to the Seller before 11:59 pm on the last day of the inpsection period.  ",
+    "Question Type": "BINSR"
+}

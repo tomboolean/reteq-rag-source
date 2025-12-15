@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What happens if the seller does not respond to the BINSR",
+    "Broker Answer": "After the seller's 5 days have passed, the buyer can either move forward or cancel the contract. Its best to contact the listing agent and make sure they are responding within the time frame alloted on the BINSR.",
+    "Question Type": "BINSR"
+}

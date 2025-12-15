@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Does my Buyer need to obtain both Seller's and Buyer's title insurance?",
+    "Broker Answer": "Not necessarily. Customarily a Seller's policy is enough. A Buyer's policy, sometimes lender required,may provide additional coverage but may not be worth the cost.. Check with your Title company to weigh the cost benefits of an addititonal Buyer's policy.",
+    "Question Type": "Escrow.Title"
+}

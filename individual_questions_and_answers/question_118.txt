@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How should I guide my Seller when filling out the Seller Property Disclosure Statement (SPDS)",
+    "Broker Answer": "Advise your Seller to fill out in as much detail as they can,  disclosing everything they know is important.  Tell them not to make anything up however and be accurate.",
+    "Question Type": "Disclosures"
+}

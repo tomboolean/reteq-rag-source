@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What happens if we have a dispute over cancellation of escrow",
+    "Broker Answer": "The Title and Escrow Company's legal department will make the decision",
+    "Question Type": "Law"
+}

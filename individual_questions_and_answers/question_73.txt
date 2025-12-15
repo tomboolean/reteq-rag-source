@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How much does joinning the MLS costs",
+    "Broker Answer": "Contact you local MLS for dues,  your broker will advise you on which associations may be best for you and your business.",
+    "Question Type": "MLS"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My client wants me to do something that I think may be illegal. Help.",
+    "Broker Answer": "Talk to your Broker. Should a request be illegal or unethical you may have to surrender your relationship with that client.",
+    "Question Type": "Ethics"
+}

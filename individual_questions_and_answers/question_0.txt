@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Are mediation and arbitration preferable to litigation?",
+    "Broker Answer": "That is the general thinking. Mostly because they are generally quicker and less expensive.. Many if not most conflict issues can be worth mediating and are often resolved as such. . If your client has questions or concerns, have them consult their attorney.",
+    "Question Type": "Law"
+}

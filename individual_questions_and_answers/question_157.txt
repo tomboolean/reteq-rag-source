@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Once escrow has closed, are there any other next steps on a transaction?",
+    "Broker Answer": "Congratulate your clients, maybe even give a small closing gift. Provide keys. Stay in touch with your Buyers over the next few years; if you do statistically they will Sell and Buy with you again.  If you just sold a listing are you helping your Sellers buy a new home or referring them to an agent outside of your community?",
+    "Question Type": "Escrow.Title"
+}

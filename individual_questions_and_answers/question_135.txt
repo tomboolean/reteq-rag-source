@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Is a cure notice/ notice to perform a bad thing to receive?",
+    "Broker Answer": "Yes, it means you and your client are in breach of contract and have three days to remedy the situation. Pay attention and understand its ramifications.",
+    "Question Type": "Negotiations"
+}

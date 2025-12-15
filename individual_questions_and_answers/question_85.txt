@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "I represent a Seller, we are in escrow. May I call the Buyer's Lender?",
+    "Broker Answer": "It is best to reach out to the Buyer's Agent first.",
+    "Question Type": "Financing"
+}

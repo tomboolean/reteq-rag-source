@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Why did my buyers have a loan denied after they got pre approval?",
+    "Broker Answer": "Buyers should avoid making significant purchases in escrow that may affect their credit score.  Did they lose thier job or have a big life change?  The lender will give details on the denial and then the Buyers can start the process over again once the issue is remedied.",
+    "Question Type": "Contracts"
+}

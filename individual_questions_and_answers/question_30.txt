@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can a Buyer cancel if the property does not appraise?",
+    "Broker Answer": "Typically this is where you must notify the other side immediately, let them know the property did not appraise and go back to the drawing board on negotiations.  In arizona you have 5 days to do this and to cancel.  Do not miss your deadline you could lose earnest money.",
+    "Question Type": "Contracts"
+}

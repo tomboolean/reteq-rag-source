@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Should I get a lease for a rent back?",
+    "Broker Answer": "Rent backs can create liability,  rent to own and option to purchase typically need help from a real estate contract attorney.",
+    "Question Type": "Law"
+}

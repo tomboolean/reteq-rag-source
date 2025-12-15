@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I provide legal advice to my clients?",
+    "Broker Answer": "No, you are not an attorney and can create a liability for your client and the brokerage.",
+    "Question Type": "Law"
+}

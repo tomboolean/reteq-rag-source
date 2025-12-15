@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Does my Buyer have any recourse if Seller didn't property disclose something after close of escrow?",
+    "Broker Answer": "Sometimes yes,  this is complicated and requires your Broker, attorney or your error and ommission provider to get involved.  ",
+    "Question Type": "Negotiations"
+}

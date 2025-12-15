@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can you amend a BINSR?",
+    "Broker Answer": "NO, the BINSR is intended to minimize the back and forth that could happen at the end of inspections.  There is only one shot at this so make sure it is precise and accurate and your Buyer is requesting everything they want the Seller to consider.  Remember,  the Seller may not agree to all of the repairs.. Should changes be agreed to verbally,  an addnedum will need to be drafted to what has been agreed to via the BINSR.",
+    "Question Type": "BINSR"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "When is day one of the contract acceptance period?",
+    "Broker Answer": "Day one begins the calendar day after the contract is executed by both parties.",
+    "Question Type": "Contracts"
+}

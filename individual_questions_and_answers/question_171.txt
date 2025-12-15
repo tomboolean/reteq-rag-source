@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Is an Agent permitted to offer a marketing incentive ($ or other gifts) to potential clients.",
+    "Broker Answer": "Yes, as long a the incentives are not any type of referral fee.",
+    "Question Type": "AdvertisingMarketing"
+}

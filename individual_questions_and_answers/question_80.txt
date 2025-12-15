@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Where do I do continuing education",
+    "Broker Answer": "Classes are offered on line an in person at many local and online schools.  You should be taking classes throughout the year to keep current on matters.",
+    "Question Type": "MLS"
+}

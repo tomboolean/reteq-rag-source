@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How many days does the buyer have to approve the CCRs",
+    "Broker Answer": "5 days in the state of Arizona",
+    "Question Type": "Contracts"
+}

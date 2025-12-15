@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Sellers are going through a divorce. How do I manage this?",
+    "Broker Answer": "If both spouses are on the deed you may have to work with them in seperate conversations and work closely with their divorce attorney at all times.",
+    "Question Type": "Law"
+}

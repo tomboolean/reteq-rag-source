@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How does a Buyer typically cancel an escrow without financial repercussions?",
+    "Broker Answer": "Cancel via the BINSR noting property's physical items found during inspections that Buyer finds unacceptable BEFORE the end of the inspection period.  Otherwise you may lose your clients earnest money.",
+    "Question Type": "Contracts"
+}

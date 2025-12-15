@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Is the Seller responsible for any repairs if the Buyer seeks an FHA or VA loan?",
+    "Broker Answer": "If the contract is still within the financing contingency, the buyer can cancel escrow and recieve em back",
+    "Question Type": "Financing"
+}

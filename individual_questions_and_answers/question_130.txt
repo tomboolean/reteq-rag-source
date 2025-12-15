@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Do all fixtures come with the home or do I need to write them into the contract",
+    "Broker Answer": "Yes,  all fixtures come with the home.  Some appliances are considered personal proeprty and you will need to elect to check those boxes in the contract to make sure they convey at close of escorw.",
+    "Question Type": "Negotiations"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "I'm in escrow with an Agent who seems incompetent, what do I do?",
+    "Broker Answer": "Talk to your Broker.",
+    "Question Type": "Ethics"
+}

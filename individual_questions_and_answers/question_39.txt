@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How long do I have to provide the first Loan Status Update.",
+    "Broker Answer": "First LSU is due on the 10th day after contract acceptance in the State of Arizona.",
+    "Question Type": "Contracts"
+}

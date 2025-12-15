@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can a Buyer cancel the contract via the BINSR?",
+    "Broker Answer": "Yes, if the BINSR is delievered to the Seller before 11:59 pm on the last day of the inspection.  The Buyer can reject the premises for a reason state on the BINSR and cancel the contract and get their earnest money back.",
+    "Question Type": "BINSR"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Buyer wants out of an escrow. What is the best way to cancel?",
+    "Broker Answer": "It depends on when they want to cancel and for what reason.  If its during the inspection period they must reject something on the inspection they disapprove of.  If its after the inspection period then it can be much harder to cancel without losing their earnest money.",
+    "Question Type": "Contracts"
+}

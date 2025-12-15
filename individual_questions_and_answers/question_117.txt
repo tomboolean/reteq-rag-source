@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How many days does the seller have to provide the SPDS to the buyer",
+    "Broker Answer": "In many cases you can add the SPDS to the MLS listing.  If its not in the MLS then make sure the Buyer has it within 3 days of contract acceptance.",
+    "Question Type": "Disclosures"
+}

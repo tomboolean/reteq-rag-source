@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Is there online training for my MLS.",
+    "Broker Answer": "All MLS's will have classes and support help to navigate their systems.  Its best to get their training done right away so you can effectively use the system to its fullest potential.",
+    "Question Type": "MLS"
+}

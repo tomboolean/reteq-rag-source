@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Are verbal agreements binding?",
+    "Broker Answer": "Oral agreements can be legal but are not enforcable in court. Get it in writing.",
+    "Question Type": "Law"
+}

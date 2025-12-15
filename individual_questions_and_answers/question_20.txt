@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Should I advise my clients to consult an attorney if needed?",
+    "Broker Answer": "Yes, if the clients asks for an attorney it is always best to refer one.  It takes the legal pressure off your license.",
+    "Question Type": "Law"
+}

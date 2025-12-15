@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What is the difference between Pre-Qualification and Pre-Approval",
+    "Broker Answer": "Pre-Qualificaton is down and dirty, often done over the phone and involves no underwriter scrutiny.. Pre-Approval is much more thorough, involves document submission by the Buyer and a cursory approval by an underwriter.. Pre-Approval is much more meaningful and more effective when presenting to a Seller.",
+    "Question Type": "Financing"
+}

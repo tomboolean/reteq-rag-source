@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Why should the seller fill out a SPDS even thought they never have lived in the property",
+    "Broker Answer": "Yes, they know somthing about the property - even if its just the address.",
+    "Question Type": "Disclosures"
+}

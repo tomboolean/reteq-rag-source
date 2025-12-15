@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can I share info on other offers with buyers' agents? ",
+    "Broker Answer": "No,  its not in the best interest of the Seller if you are listing agent.  Disclosing offers to other agents is frowned upon.",
+    "Question Type": "Negotiations"
+}

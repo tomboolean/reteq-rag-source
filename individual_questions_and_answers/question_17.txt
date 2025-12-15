@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My seller is a corporation.  What documents will the brokerage and the ttitle need to verify who signs",
+    "Broker Answer": "Your file, broker and title will need all the governing documents for the corporation and the legal names of all the people who will sign the contract and the deed on behalf of the corporation.",
+    "Question Type": "Law"
+}

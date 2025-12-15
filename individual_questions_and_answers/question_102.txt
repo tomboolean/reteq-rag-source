@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What are the essential items to call out on a BINSR?",
+    "Broker Answer": "A Buyer can reference anything on the inspection report or visually that they see need repair or fixing.  Its important to be precice and accurate.",
+    "Question Type": "BINSR"
+}

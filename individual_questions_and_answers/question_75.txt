@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Is Zillow 'Zestimate' pricing better or worse than doing comps via the MLS.",
+    "Broker Answer": "Zillow pricing can be accurate or very erronoeous. Trust your comparable skills and your MLS to provide the most accurate info.",
+    "Question Type": "MLS"
+}

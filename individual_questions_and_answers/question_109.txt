@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Does an addendum need a date?",
+    "Broker Answer": "Yes, all addendms must be dated next to the signature page and the contract acceptance date should be on top.",
+    "Question Type": "Addenda"
+}

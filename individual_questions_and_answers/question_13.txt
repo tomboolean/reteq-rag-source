@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Sellers are indicating that they do not want to sell to Buyers of a particular race. Help.",
+    "Broker Answer": "You must explain that this type of discrimination is against the law.  . If your Seller still insists, you should surrender your relationship with them.",
+    "Question Type": "Law"
+}

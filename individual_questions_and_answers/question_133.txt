@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How should I best begin negotiations on behalf of my client?",
+    "Broker Answer": "The best approach is to put your efforts toward the classic 'win-win' end result.. Call/speak to the other agent in real time and get an understanding of what the other side wants/needs.. Develop rapport, commonality of goals, mutual respect. It's best to have (in the other agent) a willing partner in doing the best for . each client rather than an enemy intent on getting the most from your client. You don't need to be friends, but you need to . be professional partners sharing a common goal. ",
+    "Question Type": "Negotiations"
+}

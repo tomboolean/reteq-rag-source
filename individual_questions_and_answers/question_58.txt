@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if there are liens on the property and the Seller cannot pay for them?",
+    "Broker Answer": "If liens show up that are over the value of the home or higher than the purchase contract the Seller may have to give the earnest money back to the buyer and pursue a foreclosure or a short sale with the bank.",
+    "Question Type": "Contracts"
+}

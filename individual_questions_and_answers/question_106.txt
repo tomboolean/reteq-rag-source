@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can you change the terms of an offer with an Addendum?",
+    "Broker Answer": "Yes,  as long as both Buyer and Seller agree an sign off on it.  The Addedum forms are used to adjust anything agreed to.",
+    "Question Type": "Addenda"
+}

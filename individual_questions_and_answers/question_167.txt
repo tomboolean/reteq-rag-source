@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How soon can you renew your license?",
+    "Broker Answer": "No sooner than 90 days prior to expiration.",
+    "Question Type": "Licensing"
+}

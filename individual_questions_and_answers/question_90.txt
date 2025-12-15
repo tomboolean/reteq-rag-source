@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What happens if my buyer is denied finanicng.  ",
+    "Broker Answer": "If the contract is still within the financing contingency, the buyer can cancel escrow and recieve em back",
+    "Question Type": "Financing"
+}

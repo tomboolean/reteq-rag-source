@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if the property is not a city water but a private well what do I do?",
+    "Broker Answer": "The Seller will disclose the source of the water and if its been tested.  It is the Buyers responsibility during the inspection period to inspect the well and make sure its safe,  plentiful and if its shared with other homes in the area or if its a private well.",
+    "Question Type": "Contracts"
+}

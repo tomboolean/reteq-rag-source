@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can a Buyer add gift money (cash) to a transaction before close of escrow?",
+    "Broker Answer": "Yes, as long as it has no effect on the Seller in terms of expenses or timing.",
+    "Question Type": "Financing"
+}

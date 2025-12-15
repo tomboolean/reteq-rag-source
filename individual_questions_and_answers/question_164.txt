@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Where do I go with rent disputes and/or tenant complaints?",
+    "Broker Answer": "Please review the Arizona Landlord Tenant Act onine to assist with this.",
+    "Question Type": "Resources"
+}

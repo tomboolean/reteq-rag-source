@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Who opens escrow?",
+    "Broker Answer": "Typically the Buyer's Agent.",
+    "Question Type": "Contracts"
+}

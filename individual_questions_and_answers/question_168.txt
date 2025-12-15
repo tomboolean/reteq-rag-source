@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "If I'm late, is there a 'grace period'?",
+    "Broker Answer": "Yes usually, but you will not likely be able to practice until the license is renewed with the state.",
+    "Question Type": "Licensing"
+}

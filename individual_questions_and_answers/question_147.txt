@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if the seller has turned off the untilities",
+    "Broker Answer": "The seller must have all utilities on for inspections, if Seller cannot do that then the parties need to agree to Buyer paying or Realtor paying for this.  In some cases you may have ro renegotiate on terms to make up for it.",
+    "Question Type": "Negotiations"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Seller's want a Seller's contingency of 60 days,",
+    "Broker Answer": "Yes, as long as it has no effect on the Seller in terms of expenses or timing.",
+    "Question Type": "Financing"
+}

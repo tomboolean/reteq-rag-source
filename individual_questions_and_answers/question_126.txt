@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What is a 'Stigmatized Property' and what do I need to disclose?",
+    "Broker Answer": "Suicide/homicide felony, vicinity of a sex offender and if the Seller had HIV or Aids needs to be disclosed.",
+    "Question Type": "Disclosures"
+}

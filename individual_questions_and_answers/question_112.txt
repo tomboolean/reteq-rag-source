@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can the seller be exempt from using the SPDS",
+    "Broker Answer": "Unless its agreed to in the contract between Buyer and Seller.  We advise all files have a SPDS from the Seller provided.",
+    "Question Type": "Disclosures"
+}

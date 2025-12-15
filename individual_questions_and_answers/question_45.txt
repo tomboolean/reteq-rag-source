@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "If the property is listed as an REO what do I do?",
+    "Broker Answer": "An REO means, Real Estate Owned.  Typically means the property reverted back to the bank. When you submit an offer you will but the bank or the beneficiary as the new Seller of the property and negotiate the transaction with the bank.  In many cases the bank as additional addendums that need to be understood.  If the client is not comfortable with  the bank addendums,  advise them to speak to a real estate contract atttorney.",
+    "Question Type": "Contracts"
+}

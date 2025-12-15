@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My client loves the chandlier does this come with the proeprty?",
+    "Broker Answer": "yes,  it is considered a fixture and will convey with the home purchase.",
+    "Question Type": "Negotiations"
+}

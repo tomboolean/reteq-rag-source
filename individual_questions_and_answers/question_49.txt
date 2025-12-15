@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My seller just passed away during the listing period. Is our listing agreement valid?",
+    "Broker Answer": "It depends on if there is a will or an estate plan,  please contact the family and see what they want to do and how the asset will divvy up.  It may slow down the process and you may have to negotiate further.",
+    "Question Type": "Contracts"
+}

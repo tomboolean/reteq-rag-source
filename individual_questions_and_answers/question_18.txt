@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My seller is an LLC.  What documents will the brokerage and title need to verify who signs",
+    "Broker Answer": "Your file, broker and title company will need the operating agreement and any other governing documents for the LLC. Whoever is directed to sign on behalf of the LLC will need to sign the contract in their legal name",
+    "Question Type": "Law"
+}

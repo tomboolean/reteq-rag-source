@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What are the recommended adverstising guidelines?",
+    "Broker Answer": "Its importanat to review your policy and procedure manaual and speak to your broker about cobranding with the Brokerage.  All agent branding will need approval from your brokerage internally.",
+    "Question Type": "AdvertisingMarketing"
+}

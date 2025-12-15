@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How do I find plat, lot line maps etc. ",
+    "Broker Answer": "Title should have these, possibly the current owner.. Online county records is a good source. If its new construction,  the home builder will have this information.",
+    "Question Type": "Resources"
+}

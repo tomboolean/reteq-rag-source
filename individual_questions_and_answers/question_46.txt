@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Must I present all offers (even bad ones) to my Seller?",
+    "Broker Answer": "Yes, all offers must be presented, unless the Seller elects on the listing agreement to not see all offers.  Review your exclusive right to sell listing agreement and review the Sellers elections on how they recieve contracts.",
+    "Question Type": "Contracts"
+}

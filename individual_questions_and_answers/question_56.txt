@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "We recieved the title report and the Seller has a judgement on the property what do we do?",
+    "Broker Answer": "If the property has a judgement in many cases it needs to be settled before close of escrow.  Find out how long the settlement will take and whether or not both parties in the transaction are comfortable with the settlement timeline.",
+    "Question Type": "Contracts"
+}

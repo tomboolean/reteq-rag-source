@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How many days does the buyer have to acknowledge the SPDS?",
+    "Broker Answer": "Five days.  Day one starting after it is received from the seller",
+    "Question Type": "Disclosures"
+}

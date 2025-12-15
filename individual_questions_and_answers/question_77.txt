@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "May I join more than one MLS?",
+    "Broker Answer": "You may, but check with your Broker first. your branch may have a membership that you can utilize.. You may but you may find that the majority of your business is focused in one MLS.. You may but you will incur an MLS membership fee for each association.",
+    "Question Type": "MLS"
+}

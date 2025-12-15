@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How many days does the seller have to provide info on leased items?",
+    "Broker Answer": "Time is of the essence but typically its within 3 days of contract exceptance.",
+    "Question Type": "Disclosures"
+}

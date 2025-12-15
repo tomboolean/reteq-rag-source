@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "How do I produce an estimated net sheet (closing expenses and client proceeds)?",
+    "Broker Answer": "Most Title/Escrow companies have a net sheet calculator online or used through a phone app.  This is a great way to show roughly what amount a Buyer need to bring to the table to close or what the Seller is going to net after the sale.",
+    "Question Type": "Escrow.Title"
+}

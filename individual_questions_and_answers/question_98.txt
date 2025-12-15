@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "I need help with the BINSR",
+    "Broker Answer": "Please read the disclosure section of the Arizona Purchase Contract.  Buyer dissaproval section is very important.  ",
+    "Question Type": "BINSR"
+}

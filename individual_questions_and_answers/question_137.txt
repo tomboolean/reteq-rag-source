@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My Buyers want to speak to the Sellers directly. Is this ok?",
+    "Broker Answer": "You cannot prevent it and you'll need the permission of both parties, but it is generally not a good idea. Avoid if at all possible.. Your job is to represent your clinets best interests and as a Real Estate pro who knows the ins and outs of contracts/timing/and disclosures..... it is in their (your Buyers') best interest to have you 'do the talking'.",
+    "Question Type": "Negotiations"
+}

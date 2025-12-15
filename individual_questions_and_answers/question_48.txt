@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "My seller is a foreign national. What must be done to ensure they comply with FIRPTA",
+    "Broker Answer": "If FIRPTA applies the Seller will have to pay extra taxes at close and they should be disclosing this to the Buyer.  Please check your purchase contract to see if there are extra Buyer costs.",
+    "Question Type": "Contracts"
+}

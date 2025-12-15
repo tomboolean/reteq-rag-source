@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What does the Seller not need to disclose?",
+    "Broker Answer": "Personal information that is not pertinent to the transaction.",
+    "Question Type": "Disclosures"
+}

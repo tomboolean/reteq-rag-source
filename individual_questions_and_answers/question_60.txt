@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What should I watch our for with a New Build Contract?",
+    "Broker Answer": "The contract is not goverened by Arizona Association of Realtors,  many if not most home builders use their own proprietary contracts.  If your client has questions about this contract,  its best to call your broker and refer a real estate contract attorney/. Your Broker is not familiar with all builder contracts.. Your broker will still be required to review and approve all intials and signatures.. You and your client should read the contract carefully and if there are questions, consult your broker for interpretation of the language and or a real estate contract attorney.",
+    "Question Type": "Contracts"
+}

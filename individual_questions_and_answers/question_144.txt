@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "What if the buyer is not longer responding to me",
+    "Broker Answer": "Are you in contract with that Buyer?  If so,  you must have your broker call the client with you.  If you are not incontract and have a buyer broker agreement then you must urge them to call you back as you have a legally binding contract.  If neither of these conditions exsist then they probably have gone in another direction.",
+    "Question Type": "Negotiations"
+}

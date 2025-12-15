@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Does the law require disclosure?",
+    "Broker Answer": "Yes, disclosing what you know about a property is critical for a succesful transaction and to avoid future litigation.",
+    "Question Type": "Disclosures"
+}

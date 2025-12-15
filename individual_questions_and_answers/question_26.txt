@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Who should I alert if a Buyer of Seller is threatening litigation?",
+    "Broker Answer": "Alert your Broker ASAP, they need to contact their attorney and error and omission provider.",
+    "Question Type": "Law"
+}

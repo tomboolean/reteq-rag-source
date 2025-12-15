@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Should Addendums be numbered? ",
+    "Broker Answer": "Yes,  Addendums should be numbered in chronological order.  Addnedum 1, Addendum 2 etc....",
+    "Question Type": "Addenda"
+}

@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "I am the buyers agent.  May I speak with the seller directly?",
+    "Broker Answer": "No you may not unless the listing agent gives permission to do so",
+    "Question Type": "Negotiations"
+}

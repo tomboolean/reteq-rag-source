@@ -1,0 +1,5 @@
+{
+    "Sales Agent Question": "Can you Breach a real estate contract",
+    "Broker Answer": "Yes,  there are many ways you can breach a contract,  there are typicall financial ramifiactions for the breaching party.",
+    "Question Type": "Law"
+}
