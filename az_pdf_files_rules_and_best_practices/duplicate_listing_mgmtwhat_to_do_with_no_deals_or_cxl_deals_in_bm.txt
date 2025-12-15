@@ -1,0 +1,48 @@
+       _______________________________________________________________________
+
+       When you have a listing that gets an unaccepted offer, or if one cancels, please follow the steps below:
+
+        ********What to do with Not Accepted or Canceled Offers on your Listings********:
+
+       If you have a listing, get an offer, and the offer gets rejected OR goes through but later cancels, Follow These
+       Steps:
+
+                 Create a NEW 2nd transaction in Brokermint to house these so‐called bad "No Deals". In front of
+                  the address put "(No‐Deal)" so we know which is the one that will store these "bad" files.
+                 Copy (then delete) all the "no‐deal" docs out of your original Listing file putting them into this new
+                  file (No Deal) file. Make sure all "bad" docs, "bad" contacts, & "bad" info are deleted from your
+                  Original Listing Transaction.
+                 In the new (No Deal) Transaction, use the dropdown to "Add a Checklist" and choose "Canceled or
+                  Not Accepted Transaction". In Unsorted, merge all "bad" docs together by party name, and name
+                  the new merged docs as thus: For No Deals – use “(Buyer Name) No Deal docs. For Cancelled deals
+                  use: “(Buyer Name) CXL Docs” in place of No Deal. Keep the BINSR (and/or applicable cancellation
+                  doc) and the Escrow or Lender Cancellation Notice loaded separately for CXL deals, these have
+                  their own places & are Mandatory (but while in unsorted rename them with the party’s name as
+                  noted above for each doc using BINSR, (etc.) in place of “No Deal” or “CXL Docs”. Note ‐ If it was a
+                  not accepted deal, you will have neither BINSR, Lender Denial, or an Escrow Cancel Notice, just a
+                  package of merged no deal docs.
+                 For EVERY "No Deal" on your Listing, add a new, separate, checklist into the (No Deal) file for EACH
+                  one, and add in the "bad" docs per above instructions. I will assign them from unsorted if they are
+                  named appropriately (Thanks!)
+
+       This transaction will remain open until the final close of your listing. This keeps your listing clean and ready
+       for the next deal that will go all the way to COE!
+
+       Thanks!
+
+       Lori
+
+       _____________________________________________________________________
+
+
+
+   "When do I get paid?
+To get PAID your Brokermint file must be 100% complete with: All contacts are in the file; All required and
+fully executed docs must be in the file and in the Assigned Documents area; No docs can be left in
+Unsorted (delete any that are n/a, or Assign any that are needed).
+
+The check from the title company arrives at Tru sometimes in as little as 1 but more often several days
+AFTER coe. If the Brokermint file is 100% complete (see above), the check is deposited by tru if it arrives
+by 3pm that day. Then, it can take from 3-5 Business days for the Electronic Transfer from Tru to post to
+your account; add a couple of extra business days for a first-time payment to any new account."
+

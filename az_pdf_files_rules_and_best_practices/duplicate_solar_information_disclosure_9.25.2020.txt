@@ -1,0 +1,44 @@
+                                             Solar Information Disclosure
+PROPERTY ADDRESS: _______________________________________________________________
+     Solar System is: Leased____ Owned ____ Assumable ____
+     What year was Solar installed? ________ What is the system size (KW)? _______________
+     Electric Service: APS ____ SRP ____ Other __________ Current service rate plan ___________
+     Metering Type (Choose one): Net Metering ___________ Net Billing ____________
+     Is there a buyback rate for power per (KW)? _____________________________________________
+
+IF LEASED:
+       Leasing Company Name: ______________________________________________________
+                      Address: ______________________________________________________
+                       Phone: ___________________ email: ______________________________
+
+        Current Monthly Lease Payment: _________________
+        Does the monthly payment increase annually? Yes_____ No____ If yes, how much? ______
+        How Man years are remaining on the lease term? ___________
+        Minimum Credit score required to qualify to transfer the lease: _________
+        Is there a warranty? __________________ Is there a performance guarantee? ___________
+
+IF OWNED:
+        Solar Company Name: ______________________________________________________
+                         Address: ______________________________________________________
+                          Phone: ___________________ email: _____________________________
+       Is there a warranty? __________________ is there a performance guarantee? ___________
+       Is there a loan: Yes _____ No _____
+       If yes, will the loan be paid off at closing or assumed? Paid off _______ Assumed _______
+
+IF ASSUMABLE:
+       Loan Company Name:______________________________________________________
+                    Address:______________________________________________________
+                     Phone: ___________________ email: _____________________________
+       Current Monthly Loan Payment: _________________
+       Does the monthly payment increase annually? Yes _____ No____ If yes, how much? ______
+       How Many years are remaining on the loan term? ___________
+       Minimum Credit score required to qualify to assume the loan: _________
+
+
+Seller: __________________________ Date: _______ Seller: __________________________ Date: _______
+
+
+Buyer: __________________________ Date: _______ Buyer: __________________________ Date: _______
+All information contained herein is fro sources deemed reliable but not guaranteed. Buyers should conduct their own investigation and seek legal advice. All
+figures are approximate. Brokerage and its agents are held harmless of any liability that may arise.
+
